@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% block style %}
+<style>
+  .dropdown {
+    top: 2%;
+    right: 2%;
+  }
+  .navbar {
+    text-align: right;
+  }
+  .link {
+    background-color: black;
+    padding-right: 20px;
+  }
+  .policy.textbox {
+    box-sizing: border-box;
+    width: min(100% - 2rem, 720px);
+    min-width: 0;
+    max-width: 720px;
+    margin: 5rem auto 3rem;
+    padding: 1.5rem;
+    line-height: 1.65;
+  }
+  .policy h1 {
+    font-size: clamp(2rem, 7vw, 3rem);
+    line-height: 1.1;
+  }
+  .policy h2 {
+    margin-top: 2rem;
+    line-height: 1.2;
+  }
+  .policy p {
+    margin: 1rem 0;
+  }
+  .policy a {
+    overflow-wrap: anywhere;
+  }
+  @media (max-width: 600px) {
+    .policy.textbox {
+      width: 100%;
+      margin-top: 4.5rem;
+      padding: 1rem 1.25rem 2rem;
+    }
+  }
+</style>
+{% endblock %}
+{% block content %}
+<main class="textbox policy">
+  <article>
+    <h1>{{ page.title }}</h1>
+    {{ page.content | safe }}
+  </article>
+</main>
+{% endblock content %}
+{% block visual %}{% endblock %}
