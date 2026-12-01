@@ -5,16 +5,14 @@ path = "/resume"
 # James Park
 ## Software Development Engineer
 
-Last updated: 23 Feb 2026
-[Download resume PDF](/assets/JamesParkResume2026Mar.pdf)
-
-[github (code)](https://github.com/idkwhojamesis)  
-[codepen (front-end demos)](https://codepen.io/idkwhojamesis)  
-[itch.io (games)](https://idkwhojamesis.itch.io/)
+Last updated: 30 Nov 2026
+[Download resume PDF](/assets/JamesParkResume2026Nov.pdf)
 
 Currently based in Seattle, WA
 ## Experience
-### Software Development Engineer, Amazon Web Services (Aug 2022 - Present)
+### Software Engineer II, Chewy (March 2026 - Present)
+- Joined a new team working on Vendor Funded Marketing within Chewy Ads. Full-stack work, currently focused on optimizing ad-serving latency and improving click and impressions tracking.
+### Software Development Engineer, Amazon Web Services (Aug 2022 - Dec 2025)
 - Designed and delivered high-scale, security-first features for AWS Systems Manager, serving a customer base of 100,000+ and leveraging Java, Golang, TypeScript, and AWS services (S3, CloudFormation, IAM, DynamoDB, EC2, CloudWatch, SQS, SNS).
 - Led a 14-month project to build an AWS SSM microservice in 7 isolated ISO-certified regions, requiring close coordination with multiple engineers with ISO access and bringing AWS services in ISO regions up to parity with commercial regions.
 - Built an additional UI component in the service's AWS web console for accessing the SSM Documents API (AWS SDK, TypeScript, React, Jest, Sinon).
