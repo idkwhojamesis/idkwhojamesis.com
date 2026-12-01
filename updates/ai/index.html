@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- generics -->
+  <link rel="icon" href="/favicon-16x16.png" sizes="16x16">
+  <link rel="icon" href="/favicon-32x32.png" sizes="32x32">
+  <link rel="icon" href="/android-chrome-192x192.png" sizes="192x192">
+  <!-- Android -->
+  <link rel="shortcut icon" sizes="192x192" href="/android-chrome-192x192.png">
+  <link rel="shortcut icon" sizes="512x512" href="/android-chrome-512x512.png">
+  <!-- iOS -->
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+
+  
+    <link rel="alternate" type="application/rss+xml" title="idkwhojamesis" href="https://idkwhojamesis.com/rss.xml">
+    
+
+  <title>james park</title>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=EB+Garamond&display=swap');
+    canvas {
+      width: 120vw;
+      height: 120vh;
+      display: block;
+      position: fixed;
+      z-index: 0;
+      left: -10px;
+      top: 0;
+    }
+    h1 {
+      line-height: 100%;
+    }
+    #landing-title {
+      opacity: 0.8;
+      position: fixed;
+      bottom: 35%;
+      left: 2%;
+      padding: 1rem;
+      z-index: 2;
+    }
+    .title {
+      font-size: 2em;
+      margin: 0;
+    }
+    .desc {
+      margin: 0;
+    }
+    body {
+      font-size: 1.2em;
+      height: 100vh;
+      font-family: 'EB Garamond', serif;
+      margin: 0;
+      background: black;
+      color: white;
+      display: flex;
+      flex-flow: column nowrap;
+      align-items: center;
+      overflow-wrap: break-word;
+    }
+    img {
+      display: block;
+      max-width: 80%;
+      height: auto;
+      margin-left: auto;
+      margin-right: auto;
+      padding: 30px;
+    }
+    a {
+      font-style: italic;
+      color: white;
+    }
+    code {
+      white-space: pre-wrap;
+    }
+    .textbox {
+      color: white;
+      min-width: 300px;
+      width: 50vw;
+      max-width: 600px;
+      position: relative;
+      padding: 2px;
+      margin: 20px;
+      margin-top: 100px;
+      margin-bottom: 100px;
+      z-index: 1;
+      line-height: 150%;
+    }
+    .dropdown {
+      position: fixed;
+      z-index: 2;
+      padding: 1rem;
+      display: flex;
+      flex-flow: column nowrap;
+    }
+    .navbar {
+      display: none;
+      opacity: 0;
+      flex-flow: column nowrap;
+      justify-content: space-around;
+      transition: opacity 0.7s;
+      transition-delay: 1s;
+      transition-property: opacity;
+    }
+    #menu {
+      font-style:normal; 
+      background-color:black; 
+      text-align: right;
+    }
+    #home-menu {
+      opacity: 1;
+      transition: opacity 0.7s;
+    }
+    .subtitle {
+      font-size: 1.3em;
+      font-style: italic;
+      text-decoration: none;
+      padding: 5px;
+    }
+    .link {
+      width: 120px;
+      transition: letter-spacing 0.3s;
+    }
+    .link:hover {
+      letter-spacing: 0.1em;
+    }
+    .dropdown:hover .navbar {
+      display: flex;
+      opacity: 1;
+    }
+    .dropdown:hover #home-menu {
+      opacity: 0;
+    }
+  </style>
+
+  
+  <style>
+    .dropdown {
+      top:2%;
+      right:2%;
+    }
+    .navbar {
+      text-align: right;
+    }
+    .link {
+      background-color: black;
+      padding-right: 20px;
+    }
+  </style>
+  
+
+  <script src="https://cdn.babylonjs.com/babylon.js"></script>
+  <script src="https://cdn.babylonjs.com/loaders/babylonjs.loaders.min.js"></script>
+  <script src="https://code.jquery.com/pep/0.4.3/pep.js"></script>
+</head>
+
+<body>
+  <div id="fullpage">
+      
+      
+      <div class="dropdown">
+        <a class="subtitle link" id="menu" >[ j p ]</a>
+        <nav class="navbar">
+          <a class="subtitle link" href="/">home</a>
+          <a class="subtitle link" href="/about/">about</a>
+          <a class="subtitle link" href="/portfolio/">portfolio</a>
+          <a class="subtitle link" href="/resume/">resume</a>
+          <a class="subtitle link" href="/updates/">updates</a>
+        </nav>
+        
+      </div>
+      </div>
+    </div>  
+    
+<div class="textbox">
+  <article>
+    <h1 class="title">Finally sharing my thoughts on AI</h1>
+    <time datetime="2026-11-30" class="subtitle">2026-11-30</time>
+    <blockquote>
+<p><em>“True character is revealed in the choices a human being makes under pressure - the greater the pressure, the deeper the revelation, the truer the choice to the character's essential nature.”</em> - Robert McKee, Story: Substance, Structure, Style, and the Principles of Screenwriting </p>
+</blockquote>
+<p>It was going to happen someday; I couldn't be the last blog on Earth not sharing thoughts on AI. I've been fatigued reading about AI since at least 2024, and I'll do everything I can to not repeat what everyone else talks about. And I totally get it if you still don't feel like reading about more AI related stuff, by all means feel free to skip this one, check out my other stuff, or take a walk in the park. I don't plan on writing very often about AI either (I do want to write more in general though).</p>
+<h2 id="the-usefulness-threshold">the usefulness threshold</h2>
+<p>My first feeling currently is, 2026 was the year that AI actually became useful instead of a massively expensive toy, and as someone who previously did not see 'fancy auto-complete' becoming as helpful as it was hyped to be, I've had to re-evaluate things like everyone else. </p>
+<p>November 2025 was the first time I saw LLMs crossing an actual usefulness threshold that I did not think it would cross. I was at AWS and the internal Kiro code editor had just gotten access to Sonnet 4.5. I was desperate to try anything to make deadlines, and when trying coding tasks (and after iterating a lot on my prompts) I noticed that this model no longer made up Java dependency names. It was writing code that passed human-made tests, and wrote tests that weren't just pretending to provide good coverage. Many of the jokes and frustrations I had understood to be fundamental to LLMs weren't relevant anymore, and they were actually doing some of the stuff that the big corporations claimed they could eventually do.</p>
+<p>Upon starting at Chewy in March 2026 it was immediately clear that the frontier had already rapidly advanced past what I saw with the Claude 4.5 models. No need to get into what everyone already knows, but it was wild to see the nature of my day-to-day work qualitatively change basically every week. I got ahead of my work realizing what Codex could take on, to the point of showing my seniors how to use these tools. A lot of them were still just using the ChatGPT website and making atomic code changes with Cursor.</p>
+<h2 id="good-and-bad-decisions">good and bad decisions</h2>
+<p>Now my thoughts in the other direction: Human decisions turn out to be extremely important, and are the sole factor in determining whether AI tools generate slop or produce something useful and meaningful.</p>
+<p>I think the problem now is how many important decisions developers now have to make per day, best example being that code reviews are now the bottleneck of all software development processes. Making big decisions all day used to be what senior leaders were paid to do, and now all the work is actually just being VERY careful to make the right decisions, and not making the wrong ones, because the grunt work will rapidly happen in either direction. A lot of this involves accumulating context, then separating the important parts from the filler and things like misunderstandings, miscommunication and other people's bad decisions. The rate of work is accelerating and the amount of decisions everyone has to make every day is just barely enough to handle.</p>
+<p>I've heard the opinion that 'taste' is the most important human factor now; I think its AN important factor but maybe not the most. I truly believe that human-made art is always going to be seen as valuable due to the taste and decision-making required to make great art. Great art is defined by both the elements that are included, and the elements that are NOT included. Selectively omitting, framing and abstracting are what make the difference between art and content, e.g. an intentionally shot wedding photo vs. one taken with default settings on an iPhone. I think it all just falls under decision-making.</p>
+<p>So I don't think the world has steered into a different direction because of AI, its just going the same direction it has been but much, much faster. So generic life advice is more applicable than ever: Think before you speak, type or prompt. Make the right decisions at the right time, because the consequences come fast. And genuinely embrace whatever makes you flawed/weird/unique. Make choices no one else could make, or become someone who can.</p>
+<p><em>P.S. - I haven't forgotten about the alarming level of impact the AI industry has had on our environment, world politics, and economy. Most people who are sane and do any sort of introspection are on the same page about this and feel the same way I feel (overwhelmingly concerned), so I avoided repeating what everyone already knows and feels. To those who feel otherwise, I'll point out one thing that gets overlooked: The fact of the matter is, whether you like or don't like AI, you and every community affected by AI developments never got a say in said developments. Whether or not you think its being done for good reasons, your resources are being repurposed without your consent. That alone should alarm everyone who thinks they are worth anything.</em></p>
+
+  </article>
+</div>
+                                
+    <canvas></canvas>
+    
+<script src="/js/contentVisual.js"></script>
+
+  </div>
+</body>
+
+</html>
